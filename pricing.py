@@ -1,2 +1,2 @@
 def calculate_discount(price, percent):
-    return price * percent / 100
+    return price - (price * percent / 100)
